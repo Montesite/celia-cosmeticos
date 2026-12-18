@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://celiacosmeticos.com.br/sitemap.xml
+Sitemap: https://celiaprodutosdebeleza.com.br/sitemap.xml
